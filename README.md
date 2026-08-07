@@ -384,7 +384,7 @@ make typecheck     # mypy
 |-------|------|--------|
 | Lint | ruff | 0 issues |
 | Types | mypy (strict) | 0 issues in 25 source files |
-| Tests | pytest | 78 passed |
+| Tests | pytest | 92 passed |
 | Coverage | pytest-cov | 47% (threshold: 40%) |
 
 ---
