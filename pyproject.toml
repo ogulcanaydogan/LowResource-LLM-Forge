@@ -20,7 +20,7 @@ dependencies = [
 [project.optional-dependencies]
 # GPU training deps — install on training machines only
 train = [
-    "torch>=2.1.0",
+    "torch>=2.13.0",
     "transformers>=4.36.0",
     "peft>=0.18.1",
     "bitsandbytes>=0.41.0",
@@ -29,7 +29,7 @@ train = [
     "wandb>=0.16.0",
 ]
 eval = [
-    "torch>=2.1.0",
+    "torch>=2.13.0",
     "transformers>=4.36.0",
 ]
 # These are environment-specific and mutually exclusive (different torch versions)
